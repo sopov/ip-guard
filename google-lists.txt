@@ -1,0 +1,6 @@
+https://developers.google.com/search/apis/ipranges/user-triggered-fetchers-google.json
+https://developers.google.com/search/apis/ipranges/user-triggered-fetchers.json
+https://developers.google.com/search/apis/ipranges/special-crawlers.json
+https://developers.google.com/search/apis/ipranges/googlebot.json
+https://developers.google.com/search/apis/ipranges/googlebot.json
+

@@ -1,0 +1,26 @@
+services:
+  ip-guard:
+    build: .
+    image: lsopov/ip-guard:latest
+    container_name: ip-guard
+    restart: unless-stopped
+    command: [ "-addr=:9000","-rules=/app/configs/rules.yml","-cache_ttl=120" ]
+    volumes:
+      - ./configs:/app/configs:ro
+    networks:
+      - traefik
+    ports:
+      - "127.0.0.1:9000:9000"
+    deploy:
+      resources:
+        limits:
+          cpus: "2"
+          memory: 2G
+    logging:
+      driver: json-file
+      options:
+        max-size: 50m
+        max-file: "5"
+networks:
+  traefik:
+    external: true

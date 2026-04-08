@@ -1,0 +1,45 @@
+# Go build
+/bin/
+/out/
+/build/
+*.dll
+*.so
+*.dylib
+*.test
+
+# Go modules cache
+vendor/
+*.modcache/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Logs
+*.log
+logs/
+*.jsonl
+
+# Configs (копии)
+configs/*.local.yaml
+configs/*.secret.yaml
+
+# Docker
+*.tar
+*.img
+*.pid
+
+# Temporary
+*.tmp
+*.bak
+*.old
+.DS_Store
+
+# Coverage / tests
+*.cover
+*.out
+
+# Binaries
+ip-guard
